@@ -1,0 +1,13 @@
+project7/
+│
+├─ index.html
+├─ about.html
+├─ support.html
+├─ categories.html
+│
+├─ css/
+│   └─ styles.css
+├─ js/
+│   └─ main.js
+└─ assets/
+    └─ logo.svg
